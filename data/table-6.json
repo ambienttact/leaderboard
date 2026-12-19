@@ -242,7 +242,7 @@
   {
     "id": "gemini-live-2-5-default",
     "model": "Gemini-Live-2.5",
-    "harness": "default",
+    "harness": "Default",
     "category": "proprietary",
     "scores": {
       "0.0": {
@@ -452,7 +452,7 @@
   {
     "id": "videollm-online",
     "model": "VideoLLM-Online",
-    "harness": "default",
+    "harness": "VideoLLM-Online",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -482,7 +482,7 @@
   {
     "id": "eyewo",
     "model": "EyeWO",
-    "harness": "default",
+    "harness": "EyeWO",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -512,7 +512,7 @@
   {
     "id": "mmduet",
     "model": "MMDuet",
-    "harness": "default",
+    "harness": "MMDuet",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -542,7 +542,7 @@
   {
     "id": "mmduet2",
     "model": "MMDuet2",
-    "harness": "default",
+    "harness": "MMDuet2",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -572,7 +572,7 @@
   {
     "id": "videochat3",
     "model": "VideoChat3",
-    "harness": "default",
+    "harness": "VideoChat3",
     "category": "streaming",
     "scores": {
       "0.0": {
