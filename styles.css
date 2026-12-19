@@ -6,6 +6,7 @@
   --line: #dae5ef;
   --page: #f4f8fc;
   --blue: #006eaf;
+  --blue-light: #e8f5ff;
   --teal: #007d71;
   font: 16px/1.5 Inter, ui-sans-serif, system-ui, sans-serif;
   color: var(--ink);
@@ -29,13 +30,12 @@ button { cursor: pointer; }
 .brand-icon i:nth-child(3) { height: 20px; background: #fff; }
 nav { display: flex; align-items: center; gap: 24px; font-size: .88rem; font-weight: 650; }
 nav a, .footer-inner a { text-decoration: none; }
-.nav-submit { background: #e8f5ff; border-radius: 7px; padding: 8px 12px; }
-.hero { color: white; background: radial-gradient(ellipse at 86% 0%, #135e8c 0%, #073866 37%, #051f43 77%); }
+.nav-submit { background: var(--blue-light); border-radius: 7px; padding: 8px 12px; }
+.hero { color: var(--navy); background: var(--blue-light); }
 .hero-inner { padding-block: 49px 48px; }
 h1, h2, h3, p { margin-top: 0; }
 h1 { margin-bottom: 9px; font-size: clamp(2.2rem, 6.4vw, 4rem); line-height: 1.06; letter-spacing: -.06em; }
-.intro { color: #d2e4f3; margin-bottom: 0; max-width: 64ch; }
-.intro a { color: #91d9ff; }
+.intro { color: var(--muted); margin-bottom: 0; max-width: 64ch; }
 .content { padding-block: 36px 44px; }
 .content > section + section { margin-top: 45px; }
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; align-items: end; margin-bottom: 15px; }
