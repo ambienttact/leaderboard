@@ -1,0 +1,92 @@
+[
+  {
+    "id": "blip-live-jev-qwen3-5-a3b",
+    "model": "BLIP-Live-Jev (Qwen3.5-A3B)",
+    "harness": "BLIP-Live-Jev",
+    "category": "streaming",
+    "source": "BLIP-Live-Jev \u00b7 ProactiveVideoQA results",
+    "scores": {
+      "0.0": {
+        "web": 53.63,
+        "ego": 43.26,
+        "tv": 36.45,
+        "vad": 37.77,
+        "mean": 42.78
+      },
+      "0.5": {
+        "web": 58.43,
+        "ego": 45.22,
+        "tv": 37.11,
+        "vad": 39.44,
+        "mean": 45.05
+      },
+      "1.0": {
+        "web": 62.75,
+        "ego": 47.08,
+        "tv": 37.72,
+        "vad": 40.96,
+        "mean": 47.13
+      }
+    }
+  },
+  {
+    "id": "blip-live-jev-gpt-5-6-sol",
+    "model": "BLIP-Live-Jev (GPT-5.6-Sol)",
+    "harness": "BLIP-Live-Jev",
+    "category": "streaming",
+    "source": "BLIP-Live-Jev \u00b7 ProactiveVideoQA results",
+    "scores": {
+      "0.0": {
+        "web": 55.06,
+        "ego": 38.03,
+        "tv": 37.72,
+        "vad": 36.74,
+        "mean": 41.89
+      },
+      "0.5": {
+        "web": 59.51,
+        "ego": 39.61,
+        "tv": 38.48,
+        "vad": 38.38,
+        "mean": 44.0
+      },
+      "1.0": {
+        "web": 63.57,
+        "ego": 41.1,
+        "tv": 39.19,
+        "vad": 39.85,
+        "mean": 45.93
+      }
+    }
+  },
+  {
+    "id": "blip-live-jev-gemini-3-8-flash",
+    "model": "BLIP-Live-Jev (Gemini-3.8-Flash)",
+    "harness": "BLIP-Live-Jev",
+    "category": "streaming",
+    "source": "BLIP-Live-Jev \u00b7 ProactiveVideoQA results",
+    "scores": {
+      "0.0": {
+        "web": 52.94,
+        "ego": 40.78,
+        "tv": 38.23,
+        "vad": 39.04,
+        "mean": 42.75
+      },
+      "0.5": {
+        "web": 57.26,
+        "ego": 42.61,
+        "tv": 39.29,
+        "vad": 41.27,
+        "mean": 45.11
+      },
+      "1.0": {
+        "web": 61.2,
+        "ego": 44.33,
+        "tv": 40.26,
+        "vad": 43.22,
+        "mean": 47.25
+      }
+    }
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "time": [
+    {
+      "model": "BLIP-Live",
+      "backend": "Qwen3.5-A3B",
+      "rankingId": "qwen3-5-a3b",
+      "value": 328
+    },
+    {
+      "model": "BLIP-Live-Jev",
+      "backend": "Qwen3.5-A3B",
+      "value": 36.6,
+      "jev": true,
+      "rankingId": "blip-live-jev-qwen3-5-a3b"
+    },
+    {
+      "model": "BLIP-Live-Qwen",
+      "backend": "Qwen3.5-A3B",
+      "rankingId": "blip-live-qwen",
+      "value": 332
+    }
+  ],
+  "tokens": [
+    {
+      "model": "GPT-5.6-Sol",
+      "backend": "GPT-5.6-Sol",
+      "rankingId": "gpt-5-6-sol",
+      "value": 205374368
+    },
+    {
+      "model": "BLIP-Live-Jev (GPT-5.6-Sol)",
+      "backend": "GPT-5.6-Sol",
+      "value": 9719138,
+      "jev": true,
+      "rankingId": "blip-live-jev-gpt-5-6-sol"
+    },
+    {
+      "model": "Gemini-3.8-Flash",
+      "backend": "Gemini-3.8-Flash",
+      "rankingId": "gemini-3-8-flash",
+      "value": 1592160593
+    },
+    {
+      "model": "BLIP-Live-Jev (Gemini-3.8-Flash)",
+      "backend": "Gemini-3.8-Flash",
+      "value": 53372516,
+      "jev": true,
+      "rankingId": "blip-live-jev-gemini-3-8-flash"
+    }
+  ]
+}
