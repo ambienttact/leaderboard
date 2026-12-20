@@ -22,7 +22,7 @@ jobs:
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           mkdir -p _site/data
-          cp index.html styles.css site.js .nojekyll _site/
+          cp index.html styles.css site.js favicon.svg .nojekyll _site/
           cp data/table-6.json data/jev-results.json data/submissions.json data/efficiency.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
