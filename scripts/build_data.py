@@ -61,8 +61,10 @@ def validate(record, seen, submission=None):
 def main():
     seed = read(DATA / "table-6.json")
     jev = read(DATA / "jev-results.json")
+    maintainer_results = read(DATA / "maintainer-results.json")
+    published = seed + jev + maintainer_results
     seen = set()
-    for record in seed + jev:
+    for record in published:
         validate(record, seen)
 
     submissions = []
@@ -71,7 +73,7 @@ def main():
         validate(record, seen, submission=path)
         submissions.append(record)
 
-    published_ids = {record["id"] for record in seed + jev}
+    published_ids = {record["id"] for record in published}
     measurements = read(DATA / "efficiency.json")
     require(set(measurements) == {"time", "tokens"}, "Expected timing and token data")
     for kind, records in measurements.items():
@@ -93,8 +95,8 @@ def main():
         require(measured_count, f"No measured {kind} results")
 
     output = DATA / "submissions.json"
-    output.write_text(json.dumps(submissions, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Validated {len(seed) + len(jev)} ranking entries, {len(submissions)} submissions, and {sum(map(len, measurements.values()))} efficiency entries.")
+    output.write_text(json.dumps(maintainer_results + submissions, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Validated {len(published)} ranking entries, {len(submissions)} submissions, and {sum(map(len, measurements.values()))} efficiency entries.")
 
 
 if __name__ == "__main__":
