@@ -484,7 +484,7 @@
     "model": "VideoLLM-Online",
     "releaseLabel": "CVPR 2024",
     "modelUrl": "https://github.com/showlab/videollm-online",
-    "harness": "VideoLLM-Online",
+    "harness": "Default",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -516,7 +516,7 @@
     "model": "EyeWO",
     "releaseLabel": "NeurIPS 2025",
     "modelUrl": "https://github.com/SooLab/EyeWO",
-    "harness": "EyeWO",
+    "harness": "Default",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -548,7 +548,7 @@
     "model": "MMDuet",
     "releaseLabel": "Findings of EMNLP 2025",
     "modelUrl": "https://github.com/yellow-binary-tree/MMDuet",
-    "harness": "MMDuet",
+    "harness": "Default",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -580,7 +580,7 @@
     "model": "MMDuet2",
     "releaseLabel": "ICLR 2026",
     "modelUrl": "https://github.com/yellow-binary-tree/MMDuet2",
-    "harness": "MMDuet2",
+    "harness": "Default",
     "category": "streaming",
     "scores": {
       "0.0": {
@@ -612,7 +612,7 @@
     "model": "VideoChat3",
     "releaseLabel": "arXiv · Jul 2026",
     "modelUrl": "https://github.com/MCG-NJU/VideoChat3",
-    "harness": "VideoChat3",
+    "harness": "Default",
     "category": "streaming",
     "scores": {
       "0.0": {

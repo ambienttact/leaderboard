@@ -28,9 +28,254 @@
         "mean": 41.71
       }
     },
-    "harness": "Blip Live",
+    "harness": "BLIP-Live",
     "score_conditions": {
       "tv": "with subtitles"
+    }
+  },
+  {
+    "id": "llava-onevision-2-5-4b",
+    "model": "LLaVA-OneVision-2.5-4B",
+    "releaseLabel": "arXiv · Dec 2026",
+    "modelUrl": "https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 43.32898628134825,
+        "ego": 37.54179291335884,
+        "tv": 29.56266041163093,
+        "vad": 34.78114618436593,
+        "mean": 36.3
+      },
+      "0.5": {
+        "web": 45.26898958856453,
+        "ego": 39.07689215605973,
+        "tv": 30.501198840077926,
+        "vad": 37.26247903420285,
+        "mean": 38.03
+      },
+      "1.0": {
+        "web": 47.13622291021672,
+        "ego": 40.53775124831671,
+        "tv": 31.374732128961202,
+        "vad": 39.47983180190002,
+        "mean": 39.63
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "llava-onevision-2-5-9b",
+    "model": "LLaVA-OneVision-2.5-9B",
+    "releaseLabel": "arXiv · Dec 2026",
+    "modelUrl": "https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-9B-Instruct",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 51.487266092462455,
+        "ego": 39.46733508395588,
+        "tv": 34.75013305914689,
+        "vad": 11.343975568893764,
+        "mean": 34.26
+      },
+      "0.5": {
+        "web": 57.41645637353132,
+        "ego": 41.48511588513876,
+        "tv": 36.15716926220527,
+        "vad": 11.64040107154198,
+        "mean": 36.67
+      },
+      "1.0": {
+        "web": 62.61656561876978,
+        "ego": 43.39607765645412,
+        "tv": 37.4545440813845,
+        "vad": 11.870927219910497,
+        "mean": 38.83
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "aura-2-0",
+    "model": "AURA 2.0",
+    "releaseLabel": "arXiv · Nov 2026",
+    "modelUrl": "https://huggingface.co/aurateam/AURA_2",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 47.418028750608286,
+        "ego": 24.41142917314644,
+        "tv": 24.412445906260896,
+        "vad": 22.76730953676041,
+        "mean": 29.75
+      },
+      "0.5": {
+        "web": 49.07484828702731,
+        "ego": 25.097982172145493,
+        "tv": 25.045969522416,
+        "vad": 23.27400497451358,
+        "mean": 30.62
+      },
+      "1.0": {
+        "web": 50.60108044066362,
+        "ego": 25.694523836744025,
+        "tv": 25.624049087960408,
+        "vad": 23.732841630813358,
+        "mean": 31.41
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "onestreamer-4b",
+    "model": "OneStreamer-4B",
+    "releaseLabel": "ICLR 2027",
+    "modelUrl": "https://huggingface.co/MCG-NJU/OneStreamer-4B",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 49.215359837255605,
+        "ego": 26.72868431545013,
+        "tv": 27.36475752164041,
+        "vad": 3.457858716051956,
+        "mean": 26.69
+      },
+      "0.5": {
+        "web": 53.82960532112838,
+        "ego": 27.60659413669428,
+        "tv": 28.397871844564865,
+        "vad": 3.468887728122854,
+        "mean": 28.33
+      },
+      "1.0": {
+        "web": 58.03444282405421,
+        "ego": 28.360624299782323,
+        "tv": 29.31313303259852,
+        "vad": 3.478604605198142,
+        "mean": 29.8
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "efficientstream-4b",
+    "model": "EfficientStream-4B",
+    "releaseLabel": "arXiv · Dec 2026",
+    "modelUrl": "https://huggingface.co/ahmedheakl/EfficientStream-4B",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 48.186297703422575,
+        "ego": 20.959376817219834,
+        "tv": 23.63204073039074,
+        "vad": 25.791021823760012,
+        "mean": 29.64
+      },
+      "0.5": {
+        "web": 52.5691428808306,
+        "ego": 21.646953520492257,
+        "tv": 24.266583710961378,
+        "vad": 26.954978964602404,
+        "mean": 31.36
+      },
+      "1.0": {
+        "web": 56.405081214611705,
+        "ego": 22.21503378852761,
+        "tv": 24.84353266934769,
+        "vad": 27.957665304411705,
+        "mean": 32.86
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "efficientstream-2b",
+    "model": "EfficientStream-2B",
+    "releaseLabel": "arXiv · Dec 2026",
+    "modelUrl": "https://huggingface.co/ahmedheakl/EfficientStream-2B",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 51.233985716176115,
+        "ego": 33.38522824577427,
+        "tv": 25.142552975245657,
+        "vad": 22.956296912906744,
+        "mean": 33.18
+      },
+      "0.5": {
+        "web": 55.55872355232609,
+        "ego": 34.48141094463207,
+        "tv": 25.847535930682497,
+        "vad": 23.734978070593947,
+        "mean": 34.91
+      },
+      "1.0": {
+        "web": 59.39597392295531,
+        "ego": 35.50739078280385,
+        "tv": 26.50496818766433,
+        "vad": 24.419647304971605,
+        "mean": 36.46
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "alive-8b",
+    "model": "ALIVE-8B",
+    "releaseLabel": "arXiv · Nov 2026",
+    "modelUrl": "https://huggingface.co/ALIVE-Team/ALIVE/tree/main/ALIVE-8B",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 49.271695988419644,
+        "ego": 25.08409358812561,
+        "tv": 10.110884036561012,
+        "vad": 19.350900169355292,
+        "mean": 25.95
+      },
+      "0.5": {
+        "web": 50.88986132749351,
+        "ego": 25.82949795777575,
+        "tv": 10.257386495649007,
+        "vad": 19.94952003678761,
+        "mean": 26.73
+      },
+      "1.0": {
+        "web": 52.38779620828738,
+        "ego": 26.441948076012565,
+        "tv": 10.371072404755326,
+        "vad": 20.472212833759837,
+        "mean": 27.42
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
     }
   }
 ]
