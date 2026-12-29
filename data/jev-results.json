@@ -2,6 +2,7 @@
   {
     "id": "blip-live-jev-qwen3-5-a3b",
     "model": "BLIP-Live-Jev (Qwen3.5-A3B)",
+    "releaseLabel": "arXiv · Dec 2026",
     "modelUrl": "https://github.com/SalesforceAIResearch/BLIPLiveJev",
     "harness": "BLIP-Live-Jev",
     "category": "streaming",
@@ -33,6 +34,7 @@
   {
     "id": "blip-live-jev-gpt-5-6-sol",
     "model": "BLIP-Live-Jev (GPT-5.6-Sol)",
+    "releaseLabel": "arXiv · Dec 2026",
     "modelUrl": "https://github.com/SalesforceAIResearch/BLIPLiveJev",
     "harness": "BLIP-Live-Jev",
     "category": "streaming",
@@ -64,6 +66,7 @@
   {
     "id": "blip-live-jev-gemini-3-8-flash",
     "model": "BLIP-Live-Jev (Gemini-3.8-Flash)",
+    "releaseLabel": "arXiv · Dec 2026",
     "modelUrl": "https://github.com/SalesforceAIResearch/BLIPLiveJev",
     "harness": "BLIP-Live-Jev",
     "category": "streaming",

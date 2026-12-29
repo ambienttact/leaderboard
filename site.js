@@ -1,7 +1,6 @@
 const get = (selector) => document.querySelector(selector)
 const number = new Intl.NumberFormat('en-US')
 const compact = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 })
-const labels = { proprietary: 'Proprietary', 'open-weight': 'Open-Weight', streaming: 'Streaming Video' }
 const splits = ['mean', 'web', 'ego', 'tv', 'vad']
 const sort = { key: 'mean', direction: -1 }
 
@@ -55,15 +54,18 @@ function renderRankings(entries) {
       link.textContent = entry.model
       model.append(link)
     }
-    const detail = document.createElement('small')
-    detail.textContent = labels[entry.category]
-    model.append(detail)
-    if (entry.evidence) {
-      const evidence = document.createElement('a')
-      evidence.href = entry.evidence
-      evidence.textContent = 'Evidence'
-      evidence.setAttribute('aria-label', `Evidence for ${entry.model} ${entry.version}`)
-      detail.append(' · ', evidence)
+    if (entry.releaseLabel || entry.evidence) {
+      const detail = document.createElement('small')
+      detail.textContent = entry.releaseLabel || ''
+      if (entry.evidence) {
+        const evidence = document.createElement('a')
+        evidence.href = entry.evidence
+        evidence.textContent = 'Evidence'
+        evidence.setAttribute('aria-label', `Evidence for ${entry.model} ${entry.version}`)
+        if (entry.releaseLabel) detail.append(' · ')
+        detail.append(evidence)
+      }
+      model.append(detail)
     }
     cell(row, entry.harness, 'harness')
     for (const split of splits) {

@@ -2,6 +2,7 @@
   {
     "id": "inkling-2-mini-zss9",
     "model": "Inkling 2 Mini",
+    "releaseLabel": "Nov 2026",
     "modelUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "category": "open-weight",
     "scores": {
