@@ -45,7 +45,16 @@ function renderRankings(entries) {
     if (score !== previousScore) rank = index + 1
     previousScore = score
     cell(row, rank, 'rank')
-    const model = cell(row, entry.model, 'model-name')
+    const modelUrl = entry.modelUrl
+    const model = cell(row, modelUrl ? '' : entry.model, 'model-name')
+    if (modelUrl) {
+      const link = document.createElement('a')
+      link.href = modelUrl
+      link.target = '_blank'
+      link.rel = 'noopener'
+      link.textContent = entry.model
+      model.append(link)
+    }
     const detail = document.createElement('small')
     detail.textContent = labels[entry.category]
     model.append(detail)

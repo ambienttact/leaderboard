@@ -40,6 +40,12 @@ def validate(record, seen, submission=None):
     require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", identity), f"Invalid ID {identity}")
     require(identity not in seen, f"Duplicate ID {identity}")
     require(record["category"] in CATEGORIES, f"{identity}: invalid category")
+    if "modelUrl" in record:
+        url = record["modelUrl"]
+        require(web_url(url), f"{identity}: modelUrl must be an HTTPS URL")
+        if record["category"] != "proprietary":
+            require(urlsplit(url).hostname in {"github.com", "huggingface.co"},
+                    f"{identity}: modelUrl must link to GitHub or Hugging Face for an open model")
     require(set(record["scores"]) == OMEGA, f"{identity}: expected all three omega values")
     for weight, scores in record["scores"].items():
         expected = SPLITS if submission else SPLITS | {"mean"}

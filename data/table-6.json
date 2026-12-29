@@ -4,6 +4,7 @@
     "model": "GPT-4.1",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://openai.com/index/gpt-4-1/",
     "scores": {
       "0.0": {
         "web": 57.92,
@@ -34,6 +35,7 @@
     "model": "GPT-4.1-mini",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://openai.com/index/gpt-4-1/",
     "scores": {
       "0.0": {
         "web": 54.36,
@@ -64,6 +66,7 @@
     "model": "GPT-5.6-Sol",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://openai.com/index/gpt-5-6/",
     "scores": {
       "0.0": {
         "web": 57.62,
@@ -94,6 +97,7 @@
     "model": "Gemini-2.5-Pro",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/",
     "scores": {
       "0.0": {
         "web": 55.13,
@@ -124,6 +128,7 @@
     "model": "Gemini-2.5-Flash",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/",
     "scores": {
       "0.0": {
         "web": 40.02,
@@ -154,6 +159,7 @@
     "model": "Gemini-3.1-Pro",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
     "scores": {
       "0.0": {
         "web": 50.21,
@@ -184,6 +190,7 @@
     "model": "Gemini-3.5-Flash-Lite",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
     "scores": {
       "0.0": {
         "web": 48.78,
@@ -214,6 +221,7 @@
     "model": "Gemini-3.8-Flash",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
     "scores": {
       "0.0": {
         "web": 51.22,
@@ -244,6 +252,7 @@
     "model": "Gemini-Live-2.5",
     "harness": "Default",
     "category": "proprietary",
+    "modelUrl": "https://developers.googleblog.com/en/gemini-api-io-updates/",
     "scores": {
       "0.0": {
         "web": 27.56,
@@ -274,6 +283,7 @@
     "model": "Gemini-Live-2.5",
     "harness": "BLIP-Live",
     "category": "proprietary",
+    "modelUrl": "https://developers.googleblog.com/en/gemini-api-io-updates/",
     "scores": {
       "0.0": {
         "web": 42.04,
@@ -302,6 +312,7 @@
   {
     "id": "molmo2-8b",
     "model": "Molmo2 8B",
+    "modelUrl": "https://github.com/allenai/molmo2",
     "harness": "BLIP-Live",
     "category": "open-weight",
     "scores": {
@@ -332,6 +343,7 @@
   {
     "id": "minicpm-v-4-5",
     "model": "MiniCPM-V 4.5",
+    "modelUrl": "https://github.com/OpenBMB/MiniCPM-V",
     "harness": "BLIP-Live",
     "category": "open-weight",
     "scores": {
@@ -362,6 +374,7 @@
   {
     "id": "inkling-small",
     "model": "Inkling-Small",
+    "modelUrl": "https://huggingface.co/thinkingmachines/Inkling-Small",
     "harness": "BLIP-Live",
     "category": "open-weight",
     "scores": {
@@ -392,6 +405,7 @@
   {
     "id": "gemma4-a4b",
     "model": "Gemma4-A4B",
+    "modelUrl": "https://github.com/google-deepmind/gemma",
     "harness": "BLIP-Live",
     "category": "open-weight",
     "scores": {
@@ -422,6 +436,7 @@
   {
     "id": "qwen3-5-a3b",
     "model": "Qwen3.5-A3B",
+    "modelUrl": "https://github.com/QwenLM/Qwen3.8#qwen35",
     "harness": "BLIP-Live",
     "category": "open-weight",
     "scores": {
@@ -452,6 +467,7 @@
   {
     "id": "videollm-online",
     "model": "VideoLLM-Online",
+    "modelUrl": "https://github.com/showlab/videollm-online",
     "harness": "VideoLLM-Online",
     "category": "streaming",
     "scores": {
@@ -482,6 +498,7 @@
   {
     "id": "eyewo",
     "model": "EyeWO",
+    "modelUrl": "https://github.com/SooLab/EyeWO",
     "harness": "EyeWO",
     "category": "streaming",
     "scores": {
@@ -512,6 +529,7 @@
   {
     "id": "mmduet",
     "model": "MMDuet",
+    "modelUrl": "https://github.com/yellow-binary-tree/MMDuet",
     "harness": "MMDuet",
     "category": "streaming",
     "scores": {
@@ -542,6 +560,7 @@
   {
     "id": "mmduet2",
     "model": "MMDuet2",
+    "modelUrl": "https://github.com/yellow-binary-tree/MMDuet2",
     "harness": "MMDuet2",
     "category": "streaming",
     "scores": {
@@ -572,6 +591,7 @@
   {
     "id": "videochat3",
     "model": "VideoChat3",
+    "modelUrl": "https://github.com/MCG-NJU/VideoChat3",
     "harness": "VideoChat3",
     "category": "streaming",
     "scores": {
@@ -602,6 +622,7 @@
   {
     "id": "blip-live-gemma",
     "model": "BLIP-Live-Gemma",
+    "modelUrl": "https://github.com/SalesforceAIResearch/BLIPLive",
     "harness": "BLIP-Live",
     "category": "streaming",
     "scores": {
@@ -632,6 +653,7 @@
   {
     "id": "blip-live-qwen",
     "model": "BLIP-Live-Qwen",
+    "modelUrl": "https://github.com/SalesforceAIResearch/BLIPLive",
     "harness": "BLIP-Live",
     "category": "streaming",
     "scores": {
