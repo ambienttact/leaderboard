@@ -30,8 +30,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the submission format.
 
 ## Publish
 
-Set this repository's GitHub Pages source to **GitHub Actions**. The workflow
-validates pull requests and deploys from `main`. The expected URL is
+Run `python3 scripts/build_data.py` and `node --check site.js` locally before
+pushing. Commit the regenerated `data/submissions.json` with any data changes.
+
+GitHub Pages publishes the static files from `main` at the repository root
+using its built-in deployment workflow. The site is available at
 <https://bliplive.salesforceresearch.ai/leaderboard/>. Leave the project custom
-domain blank so it inherits the family site domain. Add a link to
-`/leaderboard/` in the family site's navigation after the project site is live.
+domain blank so it inherits the family site domain.
