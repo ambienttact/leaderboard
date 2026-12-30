@@ -279,6 +279,181 @@
     }
   },
   {
+    "id": "moss-vl-realtime-11b",
+    "model": "MOSS-VL-Realtime-11B",
+    "releaseLabel": "arXiv · Aug 2026",
+    "modelUrl": "https://huggingface.co/OpenMOSS-Team/MOSS-VL-Realtime",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 51.74104650073692,
+        "ego": 19.462651737376063,
+        "tv": 31.902397605791016,
+        "vad": 6.933470286337642,
+        "mean": 27.51
+      },
+      "0.5": {
+        "web": 54.559087588151286,
+        "ego": 19.752685446550657,
+        "tv": 32.91280114077457,
+        "vad": 6.9637982324116745,
+        "mean": 28.55
+      },
+      "1.0": {
+        "web": 57.166455976583876,
+        "ego": 20.015105984368418,
+        "tv": 33.869356511174864,
+        "vad": 6.991967729379709,
+        "mean": 29.51
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "mirage-qwen3-5-4b",
+    "model": "MIRAGE-Qwen3.5-4B",
+    "releaseLabel": "arXiv · Dec 2026",
+    "modelUrl": "https://huggingface.co/kyutai/mirage-Qwen3.5-4B",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 48.10627762431633,
+        "ego": 14.555856507368393,
+        "tv": 18.0831803691062,
+        "vad": 26.722783356125433,
+        "mean": 26.87
+      },
+      "0.5": {
+        "web": 50.52726885239039,
+        "ego": 14.78361118049912,
+        "tv": 18.387195363039744,
+        "vad": 27.418465276801733,
+        "mean": 27.78
+      },
+      "1.0": {
+        "web": 52.72154427630967,
+        "ego": 14.976161573667564,
+        "tv": 18.670309653916213,
+        "vad": 28.07377049180328,
+        "mean": 28.61
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "turnwise-qwen2-5-vl-3b-step-497",
+    "model": "TurnWise-Qwen2.5-VL-3B",
+    "releaseLabel": "arXiv · Nov 2026",
+    "modelUrl": "https://huggingface.co/shuai22/turns-matter-rl-ckpt",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 45.343347055053805,
+        "ego": 13.113719016252578,
+        "tv": 17.914530948465163,
+        "vad": 8.123916982181493,
+        "mean": 21.12
+      },
+      "0.5": {
+        "web": 51.019620679284905,
+        "ego": 13.30816677107331,
+        "tv": 18.407061367032988,
+        "vad": 8.217967395223553,
+        "mean": 22.74
+      },
+      "1.0": {
+        "web": 55.6727753597868,
+        "ego": 13.477166492193835,
+        "tv": 18.802616107619542,
+        "vad": 8.29971181556196,
+        "mean": 24.06
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "joyai-vl-interaction-8b",
+    "model": "JoyAI-VL-Interaction-8B",
+    "releaseLabel": "arXiv · Jun 2026",
+    "modelUrl": "https://huggingface.co/jdopensource/JoyAI-VL-Interaction",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 44.04768878742666,
+        "ego": 15.939934108359871,
+        "tv": 13.744297408283487,
+        "vad": 13.004275259752815,
+        "mean": 21.68
+      },
+      "0.5": {
+        "web": 46.59821786027905,
+        "ego": 16.192366913198523,
+        "tv": 13.819285218813848,
+        "vad": 13.080805621848715,
+        "mean": 22.42
+      },
+      "1.0": {
+        "web": 48.95051915066808,
+        "ego": 16.423204881644835,
+        "tv": 13.891600875662032,
+        "vad": 13.154556984961044,
+        "mean": 23.1
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
+    "id": "streamapd-4b",
+    "model": "StreamAPD-4B",
+    "releaseLabel": "arXiv · Dec 2026",
+    "modelUrl": "https://huggingface.co/Alexislhb/StreamAPD-4B",
+    "harness": "Default",
+    "category": "streaming",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 49.412061349676115,
+        "ego": 8.577161214982144,
+        "tv": 6.815440773846319,
+        "vad": 3.7430165268205084,
+        "mean": 17.14
+      },
+      "0.5": {
+        "web": 51.51696904985932,
+        "ego": 8.633535074744165,
+        "tv": 6.878552113589234,
+        "vad": 3.7585491682688312,
+        "mean": 17.7
+      },
+      "1.0": {
+        "web": 53.386828601601636,
+        "ego": 8.681420389573836,
+        "tv": 6.927302470664444,
+        "vad": 3.7721449215962015,
+        "mean": 18.19
+      }
+    },
+    "score_conditions": {
+      "tv": "current-observation subtitles"
+    }
+  },
+  {
     "id": "terra-zss7-v1",
     "model": "GPT-6.1-Terra",
     "releaseLabel": "Oct 2026",
