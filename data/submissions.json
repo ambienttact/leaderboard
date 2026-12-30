@@ -277,5 +277,40 @@
     "score_conditions": {
       "tv": "current-observation subtitles"
     }
+  },
+  {
+    "id": "terra-zss7-v1",
+    "model": "GPT-6.1-Terra",
+    "releaseLabel": "Oct 2026",
+    "modelUrl": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "harness": "BLIP-Live",
+    "category": "proprietary",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 58.99252028163424,
+        "ego": 31.602396777456814,
+        "tv": 31.623847074907225,
+        "vad": 24.68259142287519,
+        "mean": 36.73
+      },
+      "0.5": {
+        "web": 61.51126999453289,
+        "ego": 32.608027864009905,
+        "tv": 32.86656165740002,
+        "vad": 25.37979782005969,
+        "mean": 38.09
+      },
+      "1.0": {
+        "web": 63.843167284928306,
+        "ego": 33.4722392208973,
+        "tv": 34.00331003761967,
+        "vad": 25.974591256563016,
+        "mean": 39.32
+      }
+    },
+    "score_conditions": {
+      "tv": "subtitles off"
+    }
   }
 ]
