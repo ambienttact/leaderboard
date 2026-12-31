@@ -487,5 +487,75 @@
     "score_conditions": {
       "tv": "subtitles off"
     }
+  },
+  {
+    "id": "gemini-4-helium",
+    "model": "Gemini-4-Helium",
+    "releaseLabel": "Dec 2026",
+    "modelUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "harness": "BLIP-Live",
+    "category": "proprietary",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 50.360274377679396,
+        "ego": 12.548234970338035,
+        "tv": 29.484981206189133,
+        "vad": 8.519219246692975,
+        "mean": 25.23
+      },
+      "0.5": {
+        "web": 52.731814944807844,
+        "ego": 12.659415411873315,
+        "tv": 30.564243515976745,
+        "vad": 8.584386296736971,
+        "mean": 26.13
+      },
+      "1.0": {
+        "web": 54.80389995814365,
+        "ego": 12.752979160966982,
+        "tv": 31.428074088753938,
+        "vad": 8.637434980494147,
+        "mean": 26.91
+      }
+    },
+    "score_conditions": {
+      "tv": "with subtitles"
+    }
+  },
+  {
+    "id": "minicpm-o-5-5-chat-4x",
+    "model": "MiniCPM-o 5.5",
+    "releaseLabel": "Dec 2026",
+    "modelUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "harness": "Default",
+    "category": "open-weight",
+    "source": "BLIP-Live maintainer evaluation · GPT-4.1 · pauc-f-v1 · Dec 2026",
+    "scores": {
+      "0.0": {
+        "web": 50.07365767089538,
+        "ego": 37.297467205586024,
+        "tv": 24.865441843817848,
+        "vad": 22.894066384926226,
+        "mean": 33.78
+      },
+      "0.5": {
+        "web": 52.35307789845983,
+        "ego": 38.54175757588137,
+        "tv": 25.138117227481704,
+        "vad": 23.556627446786496,
+        "mean": 34.9
+      },
+      "1.0": {
+        "web": 54.53600310781712,
+        "ego": 39.74047529234251,
+        "tv": 25.403491930161398,
+        "vad": 24.138792852084805,
+        "mean": 35.95
+      }
+    },
+    "score_conditions": {
+      "tv": "subtitles off"
+    }
   }
 ]
